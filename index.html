@@ -3,600 +3,376 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SOP Enterprises — Your Vision, Our Mission</title>
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>SOP Enterprises — Apple &amp; Samsung Flagship Store Ghana</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --navy:#06111F;
-  --navy-2:#0A1A2E;
-  --navy-3:#0F2340;
-  --navy-4:#162D50;
-  --gold:#C8A84B;
-  --gold-hi:#E4CB7B;
-  --gold-lo:#8B6E2A;
-  --gold-glow:rgba(200,168,75,0.15);
-  --cream:#F2EAD8;
-  --cream-dim:rgba(242,234,216,0.55);
-  --cream-faint:rgba(242,234,216,0.22);
-  --glass:rgba(255,255,255,0.035);
-  --gb:rgba(200,168,75,0.16);
-  --gb-h:rgba(200,168,75,0.38);
-}
-html{scroll-behavior:smooth}
-body{font-family:'Outfit',sans-serif;background:var(--navy);color:var(--cream);overflow-x:hidden;line-height:1.6}
-
-/* grain */
-body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");background-size:256px;pointer-events:none;z-index:9999;opacity:0.5}
-
-/* SCROLLBAR */
-::-webkit-scrollbar{width:6px}
-::-webkit-scrollbar-track{background:var(--navy)}
-::-webkit-scrollbar-thumb{background:var(--gold-lo);border-radius:3px}
-
-/* ── NAV ── */
-header{position:sticky;top:0;z-index:500;background:rgba(6,17,31,0.9);backdrop-filter:blur(24px);border-bottom:1px solid var(--gb)}
-.nav-inner{max-width:1280px;margin:0 auto;padding:0 2.5rem;height:70px;display:flex;align-items:center;justify-content:space-between;gap:2rem}
-.logo{font-family:'Cormorant Garamond',serif;font-size:1.75rem;font-weight:700;color:var(--gold);text-decoration:none;letter-spacing:.04em;flex-shrink:0}
-.logo span{font-style:italic;color:var(--gold-hi)}
-nav{display:flex;gap:2.5rem;align-items:center}
-nav a{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cream-dim);text-decoration:none;transition:color .2s}
-nav a:hover{color:var(--gold-hi)}
-.btn-nav{background:transparent;border:1px solid var(--gb-h);color:var(--gold);border-radius:100px;padding:.5rem 1.35rem;font-family:'Outfit',sans-serif;font-size:.78rem;font-weight:500;letter-spacing:.06em;cursor:pointer;text-decoration:none;transition:all .2s;display:flex;align-items:center;gap:.4rem}
-.btn-nav:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
-
-/* ── HERO ── */
-.hero-wrap{max-width:1280px;margin:0 auto;padding:0 2.5rem}
-.hero{min-height:92vh;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;padding:4rem 0 5rem}
-.hero-eyebrow{font-size:.7rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem;display:flex;align-items:center;gap:.8rem}
-.hero-eyebrow::before{content:'';width:36px;height:1px;background:var(--gold);display:block}
-.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3.4rem,5.5vw,5.8rem);font-weight:700;line-height:1.02;margin-bottom:1.5rem;color:var(--cream)}
-.hero h1 em{font-style:italic;color:var(--gold-hi)}
-.hero-desc{font-size:.98rem;line-height:1.82;color:var(--cream-dim);max-width:440px;margin-bottom:2.8rem;font-weight:300}
-.hero-actions{display:flex;flex-wrap:wrap;gap:1rem}
-.btn-gold{background:var(--gold);color:var(--navy);border:none;border-radius:100px;padding:.9rem 2.2rem;font-family:'Outfit',sans-serif;font-size:.88rem;font-weight:600;cursor:pointer;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.5rem;letter-spacing:.02em}
-.btn-gold:hover{background:var(--gold-hi);transform:translateY(-2px)}
-.btn-ghost{background:transparent;color:var(--cream-dim);border:1px solid var(--gb-h);border-radius:100px;padding:.9rem 2.2rem;font-family:'Outfit',sans-serif;font-size:.88rem;font-weight:400;cursor:pointer;text-decoration:none;transition:all .2s;display:inline-flex;align-items:center;gap:.5rem}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-hi);transform:translateY(-2px)}
-.hero-badges{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:2.25rem}
-.badge{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--gb);border-radius:100px;padding:.35rem .9rem;color:var(--cream-dim)}
-
-/* hero right — image mosaic */
-.hero-mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:1rem}
-.mosaic-main{grid-column:1/-1;border-radius:22px;overflow:hidden;border:1px solid var(--gb);height:240px;position:relative}
-.mosaic-main img{width:100%;height:100%;object-fit:cover;filter:brightness(.85)}
-.mosaic-main-label{position:absolute;bottom:1rem;left:1rem;background:rgba(6,17,31,.75);backdrop-filter:blur(10px);border:1px solid var(--gb);border-radius:100px;padding:.4rem 1rem;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-hi)}
-.mosaic-thumb{border-radius:18px;overflow:hidden;border:1px solid var(--gb);height:160px;position:relative;transition:border-color .25s}
-.mosaic-thumb:hover{border-color:var(--gb-h)}
-.mosaic-thumb img{width:100%;height:100%;object-fit:cover;filter:brightness(.82);transition:transform .4s}
-.mosaic-thumb:hover img{transform:scale(1.05)}
-.mosaic-thumb-label{position:absolute;bottom:.75rem;left:.75rem;font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:var(--cream-dim)}
-
-/* ── MARQUEE ── */
-.marquee-wrap{border-top:1px solid var(--gb);border-bottom:1px solid var(--gb);background:var(--navy-2);padding:.85rem 0;overflow:hidden}
-.marquee-track{display:flex;gap:3rem;white-space:nowrap;animation:scroll 28s linear infinite}
-.marquee-wrap:hover .marquee-track{animation-play-state:paused}
-.marquee-item{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-lo);flex-shrink:0;display:flex;align-items:center;gap:1.2rem}
-.marquee-dot{width:4px;height:4px;background:var(--gold);border-radius:50%;flex-shrink:0}
-@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* ── SECTION COMMON ── */
-.wrap{max-width:1280px;margin:0 auto;padding:7rem 2.5rem}
-.sec-label{font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem;display:flex;align-items:center;gap:.75rem}
-.sec-label::before{content:'';width:28px;height:1px;background:var(--gold)}
-.sec-h{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.2vw,2.8rem);font-weight:700;color:var(--cream);line-height:1.08;margin-bottom:3.5rem}
-.sec-h em{font-style:italic;color:var(--gold-hi)}
-hr.rule{border:none;border-top:1px solid var(--gb);max-width:1280px;margin:0 auto}
-
-/* ── ABOUT ── */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
-.about-body{font-size:.95rem;line-height:1.9;color:var(--cream-dim);font-weight:300}
-.about-body strong{color:var(--cream);font-weight:500}
-.about-body p+p{margin-top:1.2rem}
-.about-right{display:flex;flex-direction:column;gap:1rem}
-.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.stat-card{background:var(--glass);border:1px solid var(--gb);border-radius:20px;padding:1.75rem 1.5rem;text-align:center;transition:border-color .25s}
-.stat-card:hover{border-color:var(--gb-h)}
-.stat-num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;color:var(--gold);line-height:1}
-.stat-lbl{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cream-dim);margin-top:.4rem}
-.about-img-card{border-radius:20px;overflow:hidden;border:1px solid var(--gb);height:200px}
-.about-img-card img{width:100%;height:100%;object-fit:cover;filter:brightness(.8)}
-
-/* ── CATEGORIES ── */
-.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.cat-card{background:var(--glass);border:1px solid var(--gb);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,transform .3s}
-.cat-card:hover{border-color:var(--gb-h);transform:translateY(-5px)}
-.cat-img{height:200px;overflow:hidden;position:relative}
-.cat-img img{width:100%;height:100%;object-fit:cover;filter:brightness(.75);transition:transform .5s}
-.cat-card:hover .cat-img img{transform:scale(1.07)}
-.cat-img-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(6,17,31,.85))}
-.cat-img-tag{position:absolute;top:1rem;left:1rem;background:rgba(6,17,31,.65);backdrop-filter:blur(8px);border:1px solid var(--gb);border-radius:100px;padding:.3rem .85rem;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
-.cat-body{padding:1.75rem 1.75rem 2rem;flex:1;display:flex;flex-direction:column}
-.cat-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--cream);margin-bottom:1.1rem}
-.cat-list{list-style:none;margin-bottom:1.75rem;flex:1}
-.cat-list li{font-size:.83rem;color:var(--cream-dim);padding:.38rem 0;border-bottom:1px solid rgba(255,255,255,.04);display:flex;align-items:center;gap:.6rem;font-weight:300}
-.cat-list li::before{content:'';width:5px;height:1px;background:var(--gold);flex-shrink:0}
-.cat-list li:last-child{border-bottom:none}
-
-/* ── TRUST STRIP ── */
-.trust-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.trust-card{border:1px solid var(--gb);border-radius:22px;padding:2.25rem 2rem;background:var(--glass);transition:border-color .25s}
-.trust-card:hover{border-color:var(--gb-h)}
-.trust-icon{width:50px;height:50px;border-radius:14px;background:rgba(200,168,75,.1);display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem}
-.trust-icon svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.trust-card h4{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700;color:var(--cream);margin-bottom:.55rem}
-.trust-card p{font-size:.83rem;color:var(--cream-dim);line-height:1.75;font-weight:300}
-
-/* ── FEATURED PRODUCTS ── */
-.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
-.feat-card{background:var(--glass);border:1px solid var(--gb);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,transform .3s}
-.feat-card:hover{border-color:var(--gb-h);transform:translateY(-4px)}
-.feat-img{height:180px;overflow:hidden;background:var(--navy-3)}
-.feat-img img{width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.85);transition:transform .45s}
-.feat-card:hover .feat-img img{transform:scale(1.06)}
-.feat-body{padding:1.4rem;flex:1;display:flex;flex-direction:column;gap:.6rem}
-.feat-tag{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lo)}
-.feat-name{font-size:.98rem;font-weight:500;color:var(--cream);line-height:1.35}
-.feat-price{font-size:.8rem;color:var(--cream-dim);font-weight:300;font-style:italic}
-.feat-cta{margin-top:auto;padding-top:.9rem;border-top:1px solid rgba(255,255,255,.05)}
-.feat-cta a{font-size:.78rem;color:var(--gold);text-decoration:none;display:flex;align-items:center;gap:.4rem;transition:gap .2s}
-.feat-cta a:hover{gap:.8rem}
-
-/* ── LOCATIONS ── */
-.loc-split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
-.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.loc-card{background:var(--glass);border:1px solid var(--gb);border-radius:18px;padding:1.5rem 1.25rem;display:flex;align-items:center;gap:.85rem;transition:border-color .25s,transform .25s}
-.loc-card:hover{border-color:var(--gb-h);transform:translateX(4px)}
-.loc-pin{width:36px;height:36px;border-radius:10px;background:rgba(200,168,75,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.loc-pin svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.loc-name{font-size:.92rem;font-weight:500;color:var(--cream)}
-.loc-desc{font-size:.72rem;color:var(--cream-dim);margin-top:.1rem}
-.loc-visual{border-radius:24px;overflow:hidden;border:1px solid var(--gb);height:380px;position:relative}
-.loc-visual img{width:100%;height:100%;object-fit:cover;filter:brightness(.65)}
-.loc-visual-label{position:absolute;bottom:1.5rem;left:1.5rem;right:1.5rem}
-.loc-visual-label h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:700;color:var(--cream);line-height:1.1}
-.loc-visual-label p{font-size:.8rem;color:var(--cream-dim);margin-top:.4rem}
-
-/* ── TESTIMONIALS ── */
-.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.test-card{background:var(--glass);border:1px solid var(--gb);border-radius:22px;padding:2rem 1.75rem;transition:border-color .25s;display:flex;flex-direction:column;gap:1.1rem}
-.test-card:hover{border-color:var(--gb-h)}
-.test-stars{color:var(--gold);font-size:.82rem;letter-spacing:.12em}
-.test-quote{font-size:.88rem;line-height:1.8;color:var(--cream-dim);font-style:italic;font-weight:300;flex:1}
-.test-footer{display:flex;align-items:center;gap:.9rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.05)}
-.test-avatar{width:36px;height:36px;border-radius:50%;background:rgba(200,168,75,.15);border:1px solid var(--gb-h);display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:600;color:var(--gold);flex-shrink:0}
-.test-name{font-size:.78rem;color:var(--cream);font-weight:500}
-.test-role{font-size:.7rem;color:var(--cream-dim)}
-
-/* ── CTA ── */
-.cta-wrap{text-align:center;padding:8rem 2.5rem;position:relative;overflow:hidden}
-.cta-glow{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:700px;height:500px;background:radial-gradient(ellipse,rgba(200,168,75,.09) 0%,transparent 65%);pointer-events:none}
-.cta-wrap h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,5vw,4.5rem);font-weight:700;color:var(--cream);margin-bottom:1.1rem;position:relative}
-.cta-wrap h2 em{font-style:italic;color:var(--gold-hi)}
-.cta-wrap p{font-size:.98rem;color:var(--cream-dim);margin-bottom:3rem;max-width:500px;margin-left:auto;margin-right:auto;font-weight:300;line-height:1.8;position:relative}
-.wa-btn{display:inline-flex;align-items:center;gap:.75rem;background:var(--gold);color:var(--navy);text-decoration:none;border-radius:100px;padding:1.1rem 2.5rem;font-size:.92rem;font-weight:600;transition:all .2s;letter-spacing:.02em;position:relative}
-.wa-btn:hover{background:var(--gold-hi);transform:translateY(-3px);box-shadow:0 16px 48px rgba(200,168,75,.3)}
-.wa-btn svg{width:20px;height:20px;fill:var(--navy);flex-shrink:0}
-.cta-sub{margin-top:1.5rem;font-size:.75rem;color:var(--cream-faint);letter-spacing:.08em;position:relative}
-
-/* ── FOOTER ── */
-footer{border-top:1px solid var(--gb);padding:3.5rem 2.5rem;background:var(--navy-2)}
-.footer-inner{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:.75rem;text-align:center}
-.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--gold)}
-.footer-logo em{font-style:italic;color:var(--gold-hi)}
-.footer-locs{font-size:.78rem;color:var(--cream-dim);letter-spacing:.1em}
-.footer-phone{font-size:.82rem;color:var(--cream-dim)}
-.footer-tagline{font-size:.78rem;font-style:italic;color:rgba(242,234,216,.3);margin-top:.4rem;letter-spacing:.06em}
-
-/* ── FLOAT ── */
-.float-wa{position:fixed;bottom:2rem;right:2rem;z-index:800;width:58px;height:58px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 36px rgba(200,168,75,.35);text-decoration:none;transition:all .25s}
-.float-wa:hover{transform:scale(1.12);box-shadow:0 14px 48px rgba(200,168,75,.5)}
-.float-wa svg{width:27px;height:27px;fill:var(--navy)}
-
-/* ── ANIMATIONS ── */
-@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
-.fade-up{animation:fadeUp .7s ease both}
-.fade-up-1{animation-delay:.1s}
-.fade-up-2{animation-delay:.22s}
-.fade-up-3{animation-delay:.34s}
-.fade-up-4{animation-delay:.46s}
-
-/* ── RESPONSIVE ── */
-@media(max-width:1024px){
-  .hero{grid-template-columns:1fr;min-height:auto;padding:4rem 0}
-  .about-grid,.cat-grid,.trust-strip,.feat-grid,.test-grid,.loc-split{grid-template-columns:1fr}
-  .stat-row{grid-template-columns:1fr 1fr}
-  .loc-grid{grid-template-columns:1fr 1fr}
-  .hero-mosaic{grid-template-columns:1fr 1fr}
-  nav{display:none}
-  .loc-visual{height:260px}
-}
-@media(max-width:600px){
-  .stat-row,.loc-grid,.hero-mosaic{grid-template-columns:1fr}
-  .nav-inner{padding:0 1.25rem}
-  .wrap{padding:4.5rem 1.25rem}
-  .hero h1{font-size:3rem}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css" />
 </head>
-<body>
+<body id="top">
 
-<!-- NAV -->
+<div class="maint-banner" id="maintBanner">Store Notice: Maintenance mode is enabled — quotes are still accepted via WhatsApp.</div>
+
+<!-- HEADER -->
 <header>
   <div class="nav-inner">
-    <a class="logo" href="#">SOP <em>Enterprises</em></a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#products">Products</a>
-      <a href="#locations">Locations</a>
-      <a href="#contact">Contact</a>
+    <a class="logo" href="#top" id="brandLogo">SOP <em>Enterprises</em></a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#catalog" class="store-nav-link">Catalog</a>
+      <a href="#security" class="store-nav-link">Security</a>
+      <a href="#locations" class="store-nav-link">Locations</a>
+      <a href="#contact" class="store-nav-link">Quote</a>
     </nav>
-    <a class="btn-nav" href="https://wa.me/233553024113" target="_blank">
-      <svg viewBox="0 0 24 24" fill="currentColor" style="width:13px;height:13px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.122 1.524 5.858L.057 23.832a.5.5 0 0 0 .621.607l6.078-1.588A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.942 9.942 0 0 1-5.127-1.415l-.368-.218-3.808.996 1.014-3.696-.24-.38A9.942 9.942 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-      WhatsApp Us
-    </a>
+    <div class="nav-actions">
+      <button type="button" class="btn-chip" id="toggleAdminViewBtn">Admin &amp; Settings</button>
+      <button type="button" class="btn-chip" id="openBagBtn">Quote Bag <span class="bag-count" id="bagCount">0</span></button>
+      <a class="btn-nav" id="headerWaLink" href="https://wa.me/233553024113" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
   </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#catalog" class="store-nav-link">Apple &amp; Samsung Catalog</a>
+    <a href="#security" class="store-nav-link">Security Architecture</a>
+    <a href="#locations" class="store-nav-link">Ghana Delivery Hubs</a>
+    <a href="#contact" class="store-nav-link">Request Verified Quote</a>
+    <button type="button" id="mobileAdminBtn">Open Admin &amp; Settings</button>
+  </nav>
 </header>
 
-<!-- HERO -->
-<div class="hero-wrap">
-  <div class="hero">
-    <div class="hero-left">
-      <p class="hero-eyebrow fade-up">Premium Solutions — Ghana</p>
-      <h1 class="fade-up fade-up-1">Your Vision,<br /><em>Our Mission.</em></h1>
-      <p class="hero-desc fade-up fade-up-2">Premium student tech, mobile devices &amp; agricultural solutions — curated for Ghanaians who refuse to settle for less.</p>
-      <div class="hero-actions fade-up fade-up-3">
-        <a class="btn-gold" href="#products">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:15px;height:15px"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-          Explore Products
-        </a>
-        <a class="btn-ghost" href="https://wa.me/233553024113" target="_blank">Chat on WhatsApp</a>
+<!-- ══════════ STOREFRONT VIEW ══════════ -->
+<main class="view-panel active" id="storefrontView">
+  <div class="hero-wrap">
+    <section class="hero">
+      <div>
+        <p class="hero-eyebrow" id="heroEyebrow">Apple Ecosystem &amp; Samsung Flagships — Ghana</p>
+        <h1>iPhone 18, Samsung &amp;<br /><em>Full Apple Lineup.</em></h1>
+        <p class="hero-desc">Factory-sealed iPhones (iPhone 18 &amp; downwards), Samsung Galaxy Ultra flagships, MacBook, iPad, Apple Watch, AirPods, Apple TV, and HomePod — IMEI-verified and delivered across Ghana.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="#catalog">Explore All Devices</a>
+          <a class="btn-ghost" href="#contact">Request Verified Quote</a>
+        </div>
+        <div class="hero-badges">
+          <span class="badge">IMEI &amp; Serial Verified</span>
+          <span class="badge">Hardened Full-Stack Security</span>
+          <span class="badge">Fast Ghana Delivery</span>
+        </div>
       </div>
-      <div class="hero-badges fade-up fade-up-4">
-        <span class="badge">✓ Verified Products</span>
-        <span class="badge">⚡ Fast Delivery</span>
-        <span class="badge">🇬🇭 Ghana-Wide</span>
+      <div class="hero-mosaic">
+        <div class="mosaic-main">
+          <img src="/images/hero-flagships.jpg" alt="Flagship Apple iPhone and Samsung Galaxy Ultra smartphones" />
+          <div class="mosaic-label">iPhone 18 &amp; Galaxy Ultra</div>
+        </div>
+        <div class="mosaic-thumb">
+          <img src="user_uploaded_files/ttl=63d/tool_generated/watermarked_img_2229719472450300662.jpg" alt="MacBook Pro space black laptop" />
+          <div class="mosaic-label">MacBook &amp; iPad</div>
+        </div>
+        <div class="mosaic-thumb">
+          <img src="user_uploaded_files/ttl=63d/tool_generated/watermarked_img_4007647956201755130.jpg" alt="Apple Watch Ultra smartwatch" />
+          <div class="mosaic-label">Watch · AirPods · HomePod</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item"><span class="marquee-dot"></span>iPhone 18 Pro Max</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>iPhone 17 Pro Max</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Samsung Galaxy S25 Ultra</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>MacBook Pro M4</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>iPad Pro M4</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Apple Watch Ultra 2</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>AirPods Pro 2</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Apple TV 4K</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>HomePod</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>iPhone 18 Pro Max</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Samsung Galaxy S25 Ultra</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>MacBook Pro M4</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>iPad Pro M4</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Apple Watch Ultra 2</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>AirPods Pro 2</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Apple TV 4K</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>HomePod</span>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE CATALOG -->
+  <section class="wrap" id="catalog">
+    <p class="sec-label">Verified Inventory</p>
+    <h2 class="sec-h">Apple &amp; Samsung <em>Catalog</em></h2>
+    <div class="catalog-toolbar">
+      <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Product categories">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="iphone">iPhone (18 &amp; Down)</button>
+        <button type="button" class="filter-btn" data-filter="samsung">Samsung</button>
+        <button type="button" class="filter-btn" data-filter="macbook">MacBook</button>
+        <button type="button" class="filter-btn" data-filter="ipad">iPad</button>
+        <button type="button" class="filter-btn" data-filter="watch">Apple Watch</button>
+        <button type="button" class="filter-btn" data-filter="airpods">AirPods</button>
+        <button type="button" class="filter-btn" data-filter="appletv">Apple TV</button>
+        <button type="button" class="filter-btn" data-filter="homepod">HomePod</button>
+      </div>
+      <div class="search-box">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="catalogSearch" maxlength="60" placeholder="Search iPhone 18, S25, MacBook, HomePod..." aria-label="Search catalog" autocomplete="off" />
+      </div>
+    </div>
+    <div class="feat-grid" id="catalogGrid"></div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- SECURITY -->
+  <section class="wrap" id="security">
+    <p class="sec-label">Defense In Depth</p>
+    <h2 class="sec-h">Hardened Front &amp; <em>Backend Security</em></h2>
+    <div class="trust-strip">
+      <div class="trust-card">
+        <h4>Zero-XSS DOM &amp; Strict Sanitization</h4>
+        <p>Every card, order row, and alert is constructed with safe DOM APIs (zero innerHTML), strict length caps, and control-character stripping.</p>
+      </div>
+      <div class="trust-card">
+        <h4>Cryptographic Auth &amp; CSRF Defense</h4>
+        <p>Included Node.js server enforces scrypt password hashing, timing-safe comparison, HMAC-signed HttpOnly cookies, CSRF tokens, and IP lockout.</p>
+      </div>
+      <div class="trust-card">
+        <h4>Rate Limiting &amp; Security Headers</h4>
+        <p>Sliding-window rate limits, honeypot bot traps, 32 KB payload caps, HSTS, strict CSP, and X-Frame-Options DENY on the production server.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- LOCATIONS -->
+  <section class="wrap" id="locations">
+    <p class="sec-label">Delivery Hubs</p>
+    <h2 class="sec-h">Serving Customers Across <em>Ghana</em></h2>
+    <div class="loc-grid" id="locationsGrid"></div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- QUOTE FORM -->
+  <section class="wrap" id="contact">
+    <p class="sec-label">Verified Checkout</p>
+    <div class="cta-grid">
+      <div>
+        <h2 class="sec-h u-s1">Request a Verified <em>Device Quote</em></h2>
+        <p class="form-note u-s2">Submit your inquiry below—it logs straight into the backend Quote Inbox (viewable in Admin &amp; Settings) and prepares a verified WhatsApp message to our official line.</p>
+        <a class="btn-gold" id="ctaWaLink" href="https://wa.me/233553024113" target="_blank" rel="noopener noreferrer">WhatsApp: +233 553 024 113</a>
+      </div>
+      <form class="quote-form" id="quoteForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="custName">Your Name</label>
+            <input type="text" id="custName" maxlength="60" placeholder="e.g. Kwame Mensah" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="custCity">Delivery City</label>
+            <select id="custCity">
+              <option value="Accra">Accra</option>
+              <option value="Kumasi">Kumasi</option>
+              <option value="Sunyani">Sunyani</option>
+              <option value="Cape Coast">Cape Coast</option>
+              <option value="Other Ghana">Other Ghana</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="custNotes">Device / Storage / Trade-In Notes</label>
+          <textarea id="custNotes" maxlength="260" placeholder="e.g. iPhone 18 Pro Max 512GB + AirPods Pro 2"></textarea>
+        </div>
+        <div class="hp-field" aria-hidden="true">
+          <label for="websiteField">Leave blank</label>
+          <input type="text" id="websiteField" tabindex="-1" autocomplete="off" />
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn-gold">Submit &amp; Open WhatsApp</button>
+          <button type="button" class="btn-ghost" id="copyQuoteBtn">Copy Quote Summary</button>
+        </div>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ══════════ ADMIN & SETTINGS VIEW ══════════ -->
+<section class="view-panel" id="adminView">
+  <div class="admin-shell">
+    <div class="admin-head">
+      <div>
+        <p class="sec-label">Backend Control Panel</p>
+        <h2 class="sec-h u-s3">Admin &amp; <em>Store Settings</em></h2>
+      </div>
+      <div class="form-actions">
+        <span class="status-pill ok" id="backendModePill">Mode: Interactive Local Backend</span>
+        <button type="button" class="btn-ghost" id="backToStoreBtn">← Back to Storefront</button>
+        <button type="button" class="btn-danger u-s4" id="adminLogoutBtn">Lock Admin</button>
       </div>
     </div>
 
-    <div class="hero-mosaic fade-up fade-up-2">
-      <div class="mosaic-main">
-        <img src="https://images.unsplash.com/photo-1591337676887-a217a6970a8a?w=800&q=80" alt="iPhone smartphone" loading="eager" />
-        <div class="mosaic-main-label">Latest Mobile Devices</div>
+    <!-- ADMIN AUTH GATE -->
+    <div class="admin-card login-box" id="adminLoginBox">
+      <h3 class="u-s5">Protected Admin Login</h3>
+      <p class="form-note">Enter the admin passcode to manage products, customer quotes, store settings, and security logs. Default demo passcode: <strong>SOP-2026</strong></p>
+      <form class="u-s6" id="adminLoginForm" novalidate>
+        <div class="form-group">
+          <label for="adminPassInput">Admin Passcode</label>
+          <input type="password" id="adminPassInput" maxlength="64" placeholder="Enter SOP-2026" autocomplete="current-password" required />
+        </div>
+        <button type="submit" class="btn-gold" id="adminLoginSubmit">Unlock Control Panel</button>
+        <div class="form-status" id="adminLoginStatus" role="status"></div>
+      </form>
+    </div>
+
+    <!-- UNLOCKED ADMIN WORKSPACE -->
+    <div class="u-s4" id="adminWorkspace">
+      <div class="admin-tabs" role="tablist">
+        <button type="button" class="admin-tab active" data-tab="settings">Store Settings</button>
+        <button type="button" class="admin-tab" data-tab="inventory">Inventory Manager</button>
+        <button type="button" class="admin-tab" data-tab="quotes">Quote Inbox (<span id="quoteCountBadge">0</span>)</button>
+        <button type="button" class="admin-tab" data-tab="audit">Security Audit Log</button>
       </div>
-      <div class="mosaic-thumb">
-        <img src="https://images.unsplash.com/photo-1588702547919-26089e690ecc?w=400&q=80" alt="Laptop computer" loading="eager" />
-        <div class="mosaic-thumb-label">Student Tech</div>
+
+      <!-- TAB 1: SETTINGS -->
+      <div class="admin-section active" id="tab-settings">
+        <form class="admin-card" id="settingsForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="setStoreName">Store Brand Name</label>
+              <input type="text" id="setStoreName" maxlength="40" required />
+            </div>
+            <div class="form-group">
+              <label for="setWaNumber">Official WhatsApp Number (Digits Only)</label>
+              <input type="text" id="setWaNumber" maxlength="16" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="setCities">Delivery Cities (Comma Separated)</label>
+              <input type="text" id="setCities" maxlength="120" required />
+            </div>
+            <div class="form-group">
+              <label for="setCooldown">Anti-Spam Cooldown (Seconds)</label>
+              <input type="number" id="setCooldown" min="2" max="60" required />
+            </div>
+          </div>
+          <label class="toggle-row">
+            <span>Enable Maintenance Notice Banner on Storefront</span>
+            <input type="checkbox" id="setMaintenance" />
+          </label>
+          <label class="toggle-row">
+            <span>Enforce Strict Input Sanitization &amp; Honeypot Trap</span>
+            <input type="checkbox" id="setStrictSecurity" />
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn-gold">Save Settings</button>
+            <span class="form-status" id="settingsStatus"></span>
+          </div>
+        </form>
       </div>
-      <div class="mosaic-thumb">
-        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=400&q=80" alt="Agricultural produce" loading="eager" />
-        <div class="mosaic-thumb-label">Agri Products</div>
+
+      <!-- TAB 2: INVENTORY -->
+      <div class="admin-section" id="tab-inventory">
+        <form class="admin-card u-s7" id="addProductForm" novalidate>
+          <h3 class="u-s8">Add New Apple / Samsung Product</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="newProdName">Product Name</label>
+              <input type="text" id="newProdName" maxlength="60" placeholder="e.g. iPhone 18 Air" required />
+            </div>
+            <div class="form-group">
+              <label for="newProdCat">Category</label>
+              <select id="newProdCat">
+                <option value="iphone">iPhone</option>
+                <option value="samsung">Samsung</option>
+                <option value="macbook">MacBook</option>
+                <option value="ipad">iPad</option>
+                <option value="watch">Apple Watch</option>
+                <option value="airpods">AirPods</option>
+                <option value="appletv">Apple TV</option>
+                <option value="homepod">HomePod</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="newProdSpecs">Key Specs</label>
+              <input type="text" id="newProdSpecs" maxlength="100" placeholder="e.g. A19 Chip · Ultra-Thin Titanium · Unlocked" required />
+            </div>
+            <div class="form-group">
+              <label for="newProdPrice">Price / Quote Label</label>
+              <input type="text" id="newProdPrice" maxlength="40" placeholder="e.g. Contact for Quote or GHS 18,500" required />
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-gold">Add to Storefront</button>
+          </div>
+        </form>
+
+        <div class="admin-card table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr><th>Product</th><th>Category</th><th>Price Label</th><th>Stock</th><th>Action</th></tr>
+            </thead>
+            <tbody id="adminProductBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 3: QUOTES -->
+      <div class="admin-section" id="tab-quotes">
+        <div class="admin-card table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr><th>Time</th><th>Customer</th><th>City</th><th>Items / Notes</th><th>Status</th></tr>
+            </thead>
+            <tbody id="adminQuotesBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 4: SECURITY AUDIT -->
+      <div class="admin-section" id="tab-audit">
+        <div class="admin-card">
+          <div class="u-s9">
+            <h3 class="u-s8">Live Security &amp; Activity Log</h3>
+            <span class="status-pill ok" id="failedLoginPill">Failed Logins: 0 / 5</span>
+          </div>
+          <div class="audit-list" id="auditList"></div>
+        </div>
       </div>
     </div>
   </div>
-</div>
-
-<!-- MARQUEE -->
-<div class="marquee-wrap">
-  <div class="marquee-track">
-    <span class="marquee-item"><span class="marquee-dot"></span>iPhone 17 Pro Max</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>GIS Powerhouse Laptops</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Samsung Galaxy Devices</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Power Banks</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>MiFi Devices</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Fresh Produce Baskets</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Farming Tools</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Export Fruits</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Wireless Earbuds</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>External Hard Drives</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>iPhone 17 Pro Max</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>GIS Powerhouse Laptops</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Samsung Galaxy Devices</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Power Banks</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>MiFi Devices</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Fresh Produce Baskets</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Farming Tools</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Export Fruits</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>Wireless Earbuds</span>
-    <span class="marquee-item"><span class="marquee-dot"></span>External Hard Drives</span>
-  </div>
-</div>
-
-<!-- ABOUT -->
-<div class="wrap" id="about">
-  <p class="sec-label">Who We Are</p>
-  <div class="about-grid">
-    <div>
-      <h2 class="sec-h" style="margin-bottom:1.5rem">Built on Trust,<br /><em>Driven by Quality</em></h2>
-      <div class="about-body">
-        <p>SOP Enterprises delivers <strong>high-quality products</strong> and trusted solutions for students, professionals, and farmers across Ghana. From premium mobile devices and accessories to GIS laptops and sustainable agricultural products.</p>
-        <p>We help our customers succeed with <strong>affordable excellence</strong> — combining fast local delivery with verified, genuine products at every price point. Whether you're outfitting a student hostel, upgrading your farm, or seeking the latest iPhone, SOP Enterprises is your trusted partner.</p>
-      </div>
-    </div>
-    <div class="about-right">
-      <div class="stat-row">
-        <div class="stat-card"><div class="stat-num">4+</div><div class="stat-lbl">Cities Served</div></div>
-        <div class="stat-card"><div class="stat-num">3</div><div class="stat-lbl">Categories</div></div>
-        <div class="stat-card"><div class="stat-num">100%</div><div class="stat-lbl">Verified Products</div></div>
-        <div class="stat-card"><div class="stat-num">★★★★★</div><div class="stat-lbl">Customer Rating</div></div>
-      </div>
-      <div class="about-img-card">
-        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80" alt="Professional shopping experience" loading="lazy" />
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="rule" />
-
-<!-- CATEGORIES -->
-<div class="wrap" id="products">
-  <p class="sec-label">What We Offer</p>
-  <h2 class="sec-h">Product <em>Categories</em></h2>
-  <div class="cat-grid">
-    <div class="cat-card">
-      <div class="cat-img">
-        <img src="https://images.unsplash.com/photo-1588702547919-26089e690ecc?w=600&q=80" alt="Student laptop" loading="lazy" />
-        <div class="cat-img-overlay"></div>
-        <div class="cat-img-tag">Student Tech</div>
-      </div>
-      <div class="cat-body">
-        <h3 class="cat-title">Student Success Tech</h3>
-        <ul class="cat-list">
-          <li>GIS Powerhouse Laptops</li>
-          <li>Portable Power Banks</li>
-          <li>MiFi Devices</li>
-          <li>External Hard Drives</li>
-          <li>Cooling Pads</li>
-          <li>Premium Headsets</li>
-        </ul>
-        <a class="btn-gold" href="https://wa.me/233553024113" target="_blank">Explore Student Deals</a>
-      </div>
-    </div>
-    <div class="cat-card">
-      <div class="cat-img">
-        <img src="https://images.unsplash.com/photo-1591337676887-a217a6970a8a?w=600&q=80" alt="Mobile phones" loading="lazy" />
-        <div class="cat-img-overlay"></div>
-        <div class="cat-img-tag">Mobile</div>
-      </div>
-      <div class="cat-body">
-        <h3 class="cat-title">Premium Mobile &amp; Accessories</h3>
-        <ul class="cat-list">
-          <li>iPhone 17 Pro Max</li>
-          <li>iPhone 16 Pro Max</li>
-          <li>Samsung Galaxy Devices</li>
-          <li>Chargers &amp; Cables</li>
-          <li>Cases &amp; Screen Protection</li>
-          <li>Earbuds &amp; Audio</li>
-        </ul>
-        <a class="btn-gold" href="https://wa.me/233553024113" target="_blank">View Mobile Collection</a>
-      </div>
-    </div>
-    <div class="cat-card">
-      <div class="cat-img">
-        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=600&q=80" alt="Farm and produce" loading="lazy" />
-        <div class="cat-img-overlay"></div>
-        <div class="cat-img-tag">Agriculture</div>
-      </div>
-      <div class="cat-body">
-        <h3 class="cat-title">Sustainable Harvests</h3>
-        <ul class="cat-list">
-          <li>Quality Farming Tools</li>
-          <li>Seed Kits</li>
-          <li>Fresh Produce Baskets</li>
-          <li>Export Fruits</li>
-          <li>Agricultural Starter Kits</li>
-        </ul>
-        <a class="btn-gold" href="https://wa.me/233553024113" target="_blank">Explore Agri Products</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="rule" />
-
-<!-- WHY US -->
-<div class="wrap">
-  <p class="sec-label">Our Promise</p>
-  <h2 class="sec-h">Why Choose <em>SOP Enterprises</em></h2>
-  <div class="trust-strip">
-    <div class="trust-card">
-      <div class="trust-icon">
-        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-      </div>
-      <h4>Trusted Quality</h4>
-      <p>Every product is sourced from verified suppliers and thoroughly inspected before delivery. We stake our reputation on every sale.</p>
-    </div>
-    <div class="trust-card">
-      <div class="trust-icon">
-        <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-      </div>
-      <h4>Verified &amp; Genuine</h4>
-      <p>100% authentic devices and genuine agricultural inputs — backed by our satisfaction guarantee and fully transparent sourcing chain.</p>
-    </div>
-    <div class="trust-card">
-      <div class="trust-icon">
-        <svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-      </div>
-      <h4>Fast Delivery</h4>
-      <p>Reliable, timely delivery across Accra, Kumasi, Sunyani &amp; Cape Coast so you always get what you need, exactly when you need it.</p>
-    </div>
-  </div>
-</div>
-
-<hr class="rule" />
-
-<!-- FEATURED PRODUCTS -->
-<div class="wrap">
-  <p class="sec-label">Top Picks</p>
-  <h2 class="sec-h">Featured <em>Products</em></h2>
-  <div class="feat-grid">
-    <div class="feat-card">
-      <div class="feat-img">
-        <img src="https://images.unsplash.com/photo-1591337676887-a217a6970a8a?w=500&q=80" alt="iPhone" loading="lazy" />
-      </div>
-      <div class="feat-body">
-        <div class="feat-tag">Mobile</div>
-        <div class="feat-name">iPhone 17 Pro Max</div>
-        <div class="feat-price">Contact for quote</div>
-        <div class="feat-cta"><a href="https://wa.me/233553024113" target="_blank">Request Quote →</a></div>
-      </div>
-    </div>
-    <div class="feat-card">
-      <div class="feat-img">
-        <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500&q=80" alt="iPhone 16" loading="lazy" />
-      </div>
-      <div class="feat-body">
-        <div class="feat-tag">Mobile</div>
-        <div class="feat-name">iPhone 16 Pro Max</div>
-        <div class="feat-price">Contact for quote</div>
-        <div class="feat-cta"><a href="https://wa.me/233553024113" target="_blank">Request Quote →</a></div>
-      </div>
-    </div>
-    <div class="feat-card">
-      <div class="feat-img">
-        <img src="https://images.unsplash.com/photo-1678685888221-cda773a3dcdb?w=500&q=80" alt="Samsung" loading="lazy" />
-      </div>
-      <div class="feat-body">
-        <div class="feat-tag">Mobile</div>
-        <div class="feat-name">Samsung Galaxy S24 Ultra</div>
-        <div class="feat-price">Contact for quote</div>
-        <div class="feat-cta"><a href="https://wa.me/233553024113" target="_blank">Request Quote →</a></div>
-      </div>
-    </div>
-    <div class="feat-card">
-      <div class="feat-img">
-        <img src="https://images.unsplash.com/photo-1588702547919-26089e690ecc?w=500&q=80" alt="Laptop" loading="lazy" />
-      </div>
-      <div class="feat-body">
-        <div class="feat-tag">Student Tech</div>
-        <div class="feat-name">GIS Laptop Bundle</div>
-        <div class="feat-price">Contact for quote</div>
-        <div class="feat-cta"><a href="https://wa.me/233553024113" target="_blank">Request Quote →</a></div>
-      </div>
-    </div>
-    <div class="feat-card">
-      <div class="feat-img">
-        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&q=80" alt="Farming" loading="lazy" />
-      </div>
-      <div class="feat-body">
-        <div class="feat-tag">Agriculture</div>
-        <div class="feat-name">Precision Planting Kit</div>
-        <div class="feat-price">Contact for quote</div>
-        <div class="feat-cta"><a href="https://wa.me/233553024113" target="_blank">Request Quote →</a></div>
-      </div>
-    </div>
-    <div class="feat-card">
-      <div class="feat-img">
-        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=500&q=80" alt="Fresh produce" loading="lazy" />
-      </div>
-      <div class="feat-body">
-        <div class="feat-tag">Agriculture</div>
-        <div class="feat-name">Fresh Produce Basket</div>
-        <div class="feat-price">Contact for quote</div>
-        <div class="feat-cta"><a href="https://wa.me/233553024113" target="_blank">Request Quote →</a></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="rule" />
-
-<!-- LOCATIONS -->
-<div class="wrap" id="locations">
-  <p class="sec-label">Where We Serve</p>
-  <h2 class="sec-h">Service <em>Locations</em></h2>
-  <div class="loc-split">
-    <div class="loc-grid">
-      <div class="loc-card">
-        <div class="loc-pin"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div><div class="loc-name">Accra</div><div class="loc-desc">Greater Accra Region</div></div>
-      </div>
-      <div class="loc-card">
-        <div class="loc-pin"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div><div class="loc-name">Kumasi</div><div class="loc-desc">Ashanti Region</div></div>
-      </div>
-      <div class="loc-card">
-        <div class="loc-pin"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div><div class="loc-name">Sunyani</div><div class="loc-desc">Bono Region</div></div>
-      </div>
-      <div class="loc-card">
-        <div class="loc-pin"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div><div class="loc-name">Cape Coast</div><div class="loc-desc">Central Region</div></div>
-      </div>
-    </div>
-    <div class="loc-visual">
-      <img src="https://images.unsplash.com/photo-1555990538-c4c4e3e9c6c4?w=700&q=80" alt="Ghana cityscape" loading="lazy" />
-      <div class="loc-visual-label">
-        <h3>Delivering Across<br />Ghana</h3>
-        <p>Fast, reliable service from coast to coast</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<hr class="rule" />
-
-<!-- TESTIMONIALS -->
-<div class="wrap">
-  <p class="sec-label">What Clients Say</p>
-  <h2 class="sec-h">Customer <em>Testimonials</em></h2>
-  <div class="test-grid">
-    <div class="test-card">
-      <div class="test-stars">★★★★★</div>
-      <p class="test-quote">"Excellent student deals and super fast delivery. I got my GIS laptop in perfect condition, sealed and genuine. SOP is the real deal in Accra."</p>
-      <div class="test-footer">
-        <div class="test-avatar">KA</div>
-        <div><div class="test-name">Kofi Asante</div><div class="test-role">University Student, Accra</div></div>
-      </div>
-    </div>
-    <div class="test-card">
-      <div class="test-stars">★★★★★</div>
-      <p class="test-quote">"Reliable mobile products and premium support throughout. My iPhone arrived sealed and genuine. I will always come back to SOP. Highly recommended."</p>
-      <div class="test-footer">
-        <div class="test-avatar">AS</div>
-        <div><div class="test-name">Ama Sarpong</div><div class="test-role">Business Owner, Kumasi</div></div>
-      </div>
-    </div>
-    <div class="test-card">
-      <div class="test-stars">★★★★★</div>
-      <p class="test-quote">"Great farming kits and trusted agricultural solutions at fair prices. SOP has completely transformed how we source farm supplies every season."</p>
-      <div class="test-footer">
-        <div class="test-avatar">EK</div>
-        <div><div class="test-name">Emmanuel Kumi</div><div class="test-role">Farmer, Sunyani</div></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- CTA -->
-<div class="cta-wrap" id="contact">
-  <div class="cta-glow"></div>
-  <h2>Let's Help You <em>Succeed</em></h2>
-  <p>Get exclusive student deals, premium mobile bundles, and agricultural solutions directly from SOP Enterprises. One message is all it takes.</p>
-  <a class="wa-btn" href="https://wa.me/233553024113" target="_blank">
-    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.122 1.524 5.858L.057 23.832a.5.5 0 0 0 .621.607l6.078-1.588A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.942 9.942 0 0 1-5.127-1.415l-.368-.218-3.808.996 1.014-3.696-.24-.38A9.942 9.942 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-    Chat on WhatsApp: +233 553 024 113
-  </a>
-  <p class="cta-sub">Available on WhatsApp · Fast response guaranteed</p>
-</div>
+</section>
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-inner">
-    <div class="footer-logo">SOP <em>Enterprises</em></div>
-    <p class="footer-locs">Accra &nbsp;·&nbsp; Kumasi &nbsp;·&nbsp; Sunyani &nbsp;·&nbsp; Cape Coast</p>
-    <p class="footer-phone">+233 553 024 113</p>
-    <p class="footer-tagline">Your Vision, Our Mission.</p>
-  </div>
+  <div class="footer-logo" id="footerLogo">SOP <em>Enterprises</em></div>
+  <p class="footer-meta" id="footerMeta">Accra · Kumasi · Sunyani · Cape Coast · +233 553 024 113</p>
+  <p class="footer-meta u-s10">Your Vision, Our Mission. · Apple Ecosystem &amp; Samsung Flagship Specialist</p>
 </footer>
 
-<!-- FLOAT WA -->
-<a class="float-wa" href="https://wa.me/233553024113" target="_blank" title="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.122 1.524 5.858L.057 23.832a.5.5 0 0 0 .621.607l6.078-1.588A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.942 9.942 0 0 1-5.127-1.415l-.368-.218-3.808.996 1.014-3.696-.24-.38A9.942 9.942 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-</a>
+<!-- QUOTE BAG DRAWER -->
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="drawer" id="bagDrawer" aria-label="Quote Bag">
+  <div class="drawer-head">
+    <h3>Your Quote Bag</h3>
+    <button type="button" class="drawer-close" id="closeBagBtn" aria-label="Close bag">×</button>
+  </div>
+  <div class="drawer-body" id="bagList"></div>
+  <div class="drawer-foot">
+    <button type="button" class="btn-gold" id="drawerWhatsAppBtn">Send Bag to WhatsApp</button>
+    <button type="button" class="btn-ghost" id="clearBagBtn">Clear Bag</button>
+  </div>
+</aside>
 
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="/app.js" defer></script>
 </body>
 </html>

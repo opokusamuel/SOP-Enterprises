@@ -1,0 +1,13 @@
+{
+  "name": "sop-enterprises-mobile",
+  "version": "1.0.0",
+  "description": "SOP Enterprises — Hardened iPhone & Samsung Mobile Storefront",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
