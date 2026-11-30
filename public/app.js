@@ -1,20 +1,20 @@
 'use strict';
 (() => {
   const STORAGE_KEY = 'sop_fullstack_state_v2';
-  const DEMO_PASSCODE = 'SOP-2026';
-  const MAX_LOGIN_FAILS = 5;
+  const DEMO_PASSCODE = 'Samuel@opoku';
+  const MAX_LOGIN_FAILS = 7;
 
   const IMG = Object.freeze({
     hero: '/images/hero-flagships.jpg',
     iphone: '/images/iphone-lineup.jpg',
     samsung: '/images/samsung-ultra.jpg',
     acc: '/images/mobile-accessories.jpg',
-    macbook: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_2229719472450300662.jpg',
-    ipad: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_13362764699556920435.jpg',
-    watch: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_4007647956201755130.jpg',
-    airpods: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_10989293705132586825.jpg',
-    appletv: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_6718250593282606716.jpg',
-    homepod: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_4796808694913733325.jpg'
+   macbook: '/images/macbook.jpg',
+   ipad: '/images/ipad.jpg',
+  watch: '/images/watch.jpg',
+    airpods: '/images/airpods.jpg',
+   appletv: '/images/appletv.jpg',
+homepod: '/images/homepod.jpg',
   });
 
   const DEFAULT_PRODUCTS = [
