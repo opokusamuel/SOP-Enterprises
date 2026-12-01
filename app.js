@@ -15,6 +15,8 @@
     airpods: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_10989293705132586825.jpg',
     appletv: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_6718250593282606716.jpg',
     homepod: 'user_uploaded_files/ttl=63d/tool_generated/watermarked_img_4796808694913733325.jpg'
+    iphone17pro: '/images/iPhone17pro.jpg',
+iphonecharger: '/images/iPhonecharger.jpg',
   });
 
   const DEFAULT_PRODUCTS = [
