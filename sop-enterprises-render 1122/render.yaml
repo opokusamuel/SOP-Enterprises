@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sop-enterprises-mobile
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: ""
+    startCommand: "npm start"
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
