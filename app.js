@@ -1,7 +1,7 @@
 'use strict';
 (() => {
   const STORAGE_KEY = 'sop_fullstack_state_v2';
-  const DEMO_PASSCODE = 'SOP-2026';
+  const DEMO_PASSCODE = 'SOP-2000';
   const MAX_LOGIN_FAILS = 5;
 
   const IMG = Object.freeze({
